@@ -3,8 +3,6 @@ version: 31a
 slug: argon_one_temp_linear
 description: Actively keeping your Argon One cool.
 arch:
-  - armhf
-  - armv7
   - aarch64
 auth_api: true
 homeassistant_api: true
@@ -40,9 +38,9 @@ devices:
   - /dev/i2c-26
 url: https://community.home-assistant.io/t/argon-one-active-cooling-addon/262598/
 map:
-  - config
+  - homeassistant_config
   - ssl
-  - addons
+  - local_apps
   - backup
   - share
   - media
